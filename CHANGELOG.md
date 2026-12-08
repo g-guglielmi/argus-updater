@@ -13,6 +13,14 @@ without a Release; collect those changes under **Unreleased** until the next tag
 
 ## [Unreleased]
 
+## [0.2.31] - 2026-12-08
+
+### Changed
+- **Base image: Alpine Linux 3.25** (was 3.24), with its current packages and security fixes.
+  Nothing changes in what the updater does: the tests ran against the new image, and the
+  untagged `:latest` build of it has run on a probe since 2026-12-08.
+- **CI:** softprops/action-gh-release 3.0.5 and sigstore/cosign-installer 4.1.4.
+
 ## [0.2.30] - 2026-11-17
 
 ### Added
