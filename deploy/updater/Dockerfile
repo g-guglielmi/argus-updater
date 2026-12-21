@@ -20,7 +20,7 @@
 # Pinned by digest as well as by tag: a tag can be re-pointed upstream without any change here, a
 # digest can't. Dependabot (.github/dependabot.yml) moves the digest and the 3.x line with a
 # reviewed pull request, as in the core repo.
-FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 # docker-cli: `docker pull` + talk to the Engine API. curl: Engine API over the unix socket + a
 # best-effort /healthz probe of the new core. jq: read/write the JSON channel files. (No compose
