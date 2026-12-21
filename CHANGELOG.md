@@ -13,6 +13,13 @@ without a Release; collect those changes under **Unreleased** until the next tag
 
 ## [Unreleased]
 
+## [0.2.32] - 2026-12-21
+
+### Changed
+- **Base image: Alpine Linux 3.25 refreshed** to its current build, with the packages and
+  security fixes published since 0.2.31. Nothing changes in what the updater does.
+- **CI:** softprops/action-gh-release 3.0.6.
+
 ## [0.2.31] - 2026-12-08
 
 ### Changed
